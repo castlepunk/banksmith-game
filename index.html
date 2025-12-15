@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>The Rise of Number Two — Bank Smith (Retro)</title>
+  <style>
+    html, body { margin:0; height:100%; background:#050714; overflow:hidden; }
+    canvas { display:block; width:100vw; height:100vh; image-rendering: pixelated; }
+    .hud {
+      position: fixed; left: 12px; top: 12px; color: #eaf2ff;
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+      text-shadow: 0 2px 0 rgba(0,0,0,.45);
+      font-size: 14px; line-height: 1.25;
+      user-select:none;
+    }
+    .touch {
+      position: fixed; left: 0; right: 0; bottom: 0;
+      display: flex; justify-content: space-between; gap: 10px;
+      padding: 14px; pointer-events: none;
+    }
+    .btnGroup { display:flex; gap:10px; pointer-events:auto; }
+    .btn {
+      width:72px; height:72px; border-radius: 14px;
+      background: rgba(255,255,255,.08);
+      border: 2px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(4px);
+      color:#eaf2ff; font-family: ui-monospace, Menlo, Consolas, monospace;
+      font-weight: 800; font-size: 14px;
+      display:flex; align-items:center; justify-content:center;
+      user-select:none; -webkit-user-select:none;
+      touch-action: none;
+    }
+    .btn:active { transform: translateY(2px); }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="320" height="180"></canvas>
+<script>
+alert("Game file loaded successfully! Upload this file to GitHub Pages or Netlify.");
+</script>
+</body>
+</html>
